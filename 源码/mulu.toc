@@ -1,0 +1,6 @@
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 圖國第一　　　　\hspace {1em}三
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 料敵第二　　　　\hspace {1em}五
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 治兵第三　　　　\hspace {1em}八
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 論將第四　　　　\hspace {1em}十
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 應變第五　　　　\hspace {1em}十二
+\par \hspace {0.5em}\fontsize {27.2pt}{14.4mm}\selectfont 勵士第六　　　　\hspace {1em}十五
